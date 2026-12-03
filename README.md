@@ -8,7 +8,7 @@
 <h3 align="center">Cyryl M.</h3>
 
 <p align="center">
-  Full-stack engineer from Wrocław. Go, React Native, Next.js, Linux.<br>
+  Full-stack engineer from Wrocław. Next.js, Go, React Native, Linux.<br>
   Currently leading a project and mentoring the team.
 </p>
 
