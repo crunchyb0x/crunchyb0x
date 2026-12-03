@@ -5,7 +5,7 @@
   <img src="./assets/fern.svg" width="72" alt="">
 </p>
 
-<h3 align="center">Cyryl Majewski</h3>
+<h3 align="center">Cyryl M.</h3>
 
 <p align="center">
   Full-stack engineer from Wrocław. Go, React Native, Next.js, Linux.<br>
