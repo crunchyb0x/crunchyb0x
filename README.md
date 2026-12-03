@@ -15,7 +15,7 @@
 <p align="center">
   <a href="https://crunchyb0x.dev">crunchyb0x.dev</a> ·
   <a href="https://www.linkedin.com/in/cyryl-majewski/">LinkedIn</a> ·
-  <a href="mailto:cyryl@crunchyb0x.dev">email</a>
+  <a href="mailto:hi@crunchyb0x.dev">email</a>
 </p>
 
 <!--
